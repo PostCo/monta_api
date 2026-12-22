@@ -1,8 +1,8 @@
 PATH
   remote: .
   specs:
-    monta_api (0.1.4)
-      activesupport (~> 7.0)
+    monta_api (0.1.5)
+      activesupport (>= 7.0, < 9)
       faraday (~> 2.5)
       zeitwerk (~> 2.6)
 
